@@ -4,7 +4,7 @@ SinkSamp metagenomes paper data and analysis
 ## Bash and R code for running analyses
 
 ### Sink drain metagenomics:
-1. Assembly and analysis: (code/1_1_sink_metagenomes.bash)
+[1. Assembly and analysis:](code/1_1_sink_metagenomes.bash)
 2. Data visualisation: (code/1_2_sink_metagenomes_tax_profiles_AMR_heatmaps.R)
 
 ### Whole-genome sequencing:
