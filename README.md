@@ -18,7 +18,7 @@ SinkSamp metagenomes paper data and analysis
 8. Assessing impact of sequencing depth with rarefaction curves: [3_3_microbiomes_comparisons_rarefaction_tests.R](code/3_3_microbiomes_comparisons_rarefaction_tests.R)
 
 ## Files 
-- 3D-printed SinkSampGuide to assist with sampling back draining sinks:
+- 3D-printed SinkSampGuide to assist with sampling back draining sinks: [SinkSampGuide.stl](SinkSampGuide.stl)
 
 Files that are named in bash and R code are found in [data](data/) for use in re-analyses.
 ### Sink drain metagenomes
