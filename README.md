@@ -22,7 +22,7 @@ SinkSamp metagenomes paper data and analysis
 
 Files that are named in bash and R code are found in [data](data/) for use in re-analyses.
 ### Sink drain metagenomes
-- Tables used in R code for sink drain metagenomics: [data/1_sink_metagenomes/](data/1_sink_metagenomes/)
+- Tables used in R code for sink drain metagenomics: [1_sink_metagenomes/](data/1_sink_metagenomes/)
 
 ### Whole-genome sequencing
 - Average nucleotide identity heatmap tables: [2_WGS_analysis/](data/2_WGS_analysis/)
