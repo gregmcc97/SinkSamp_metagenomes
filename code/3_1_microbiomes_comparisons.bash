@@ -342,10 +342,10 @@ make_ktaxonomy.py \
 for i in *-kraken2_output-shuf.txt ; do
     sample=${i/-kraken2_output-shuf.txt/} &&
     grep "${sample}" files_list.txt |
-    while IFS=$'\t' read samp length max line linemil ; do
+    while IFS=$'\t' read samp length max line maxlinemil ; do
         make_kreport.py -i $i \
             -t ~/db/kraken2/standard-kraken-20260226/db_taxonomy.txt \
-            -o raw_reports/${sample}--${linemil}_report.txt
+            -o raw_reports/${sample}--${maxlinemil}_report.txt
     done
 done
 
@@ -355,24 +355,23 @@ done
 
 cut -f1 files_list.txt |
 while read line ; do
-    mkdir subsamples/${line}
-done
-
-cut -f1 files_list.txt |
-while read line ; do
+    mkdir subsamples/${line} &&
     mkdir subsamples/${line}/reports
 done
 
 for i in *-kraken2_output-shuf.txt ; do
     sample=${i/-kraken2_output-shuf.txt/} &&
     grep "${sample}" files_list.txt |
-    while IFS=$'\t' read samp length max line linemil ; do
+    while IFS=$'\t' read samp length max line maxlinemil ; do
         head -${line} subsample_list.txt |
         while IFS=$'\t' read subsampline linemil threshold ; do
             echo "head -${subsampline} $i > subsamples/${sample}/${sample}--${linemil}_output.txt && make_kreport.py -i subsamples/${sample}/${sample}--${linemil}_output.txt -t ~/db/kraken2/standard-kraken-20260226/db_taxonomy.txt -o subsamples/${sample}/reports/${sample}--${linemil}_report.txt && pigz subsamples/${sample}/${sample}--${linemil}_output.txt"
         done
     done
-done
+done > subsamplecomm.txt
+
+# Rub subsample commands in parallel
+parallel -j 50 < subsamplecomm.txt
 
 
 # Run bracken - can adjust this to use different thresholds, but here we use default threshold of 10.
