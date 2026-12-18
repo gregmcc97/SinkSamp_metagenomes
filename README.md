@@ -1,5 +1,10 @@
 # SinkSamp_metagenomes
-SinkSamp metagenomes paper data and analysis
+SinkSamp metagenomes data and analysis
+
+Associated with the article ***Hospital sink drains harbour species-rich microbial communities and are enriched in resistance elements***
+Pre-print: [doi: 10.64898/2026.12.16.774252](https://doi.org/10.64898/2026.12.16.774252)
+
+Gregory E. McCallum, Matthew Kelbrick, Buthaina Al Farsi, Samuel R. Wheatley, Charlie McDonald, Mohammad R. Khan, Ginny Moore, Danielle Mclaughlan, Jonathan Folb, James P. J. Hall 
 
 ## Bash and R code for running analyses
 
@@ -32,4 +37,8 @@ Files that are named in bash and R code are found in [data](data/) for use in re
 - Files used for comparative analysis and rarefaction tests: [3_microbiomes_comparisons/](data/3_microbiomes_comparisons/)
 *note that all_depths_bracken_species_merged-t10.tsv is not present due to large file size. This would need to be regenerated following the code in [3_1_microbiomes_comparisons.bash](code/3_1_microbiomes_comparisons.bash)*
 - ARG abundance files for ARG diversity analysis: [3_microbiomes_comparisons/ARGs/](data/3_microbiomes_comparisons/ARGs/)
+
+##
+
+Questions, comments, suggestions: please [get in touch](G.E.McCallum@liverpool.ac.uk)
 
